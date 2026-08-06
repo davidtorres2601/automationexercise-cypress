@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "email": "deyvi2601@gmail.com",
+    "password": "nicolas1000"
+  },
+  "invalidUser": {
+    "email": "incorrecto@test.com",
+    "password": "123456789"
+  }
+}
