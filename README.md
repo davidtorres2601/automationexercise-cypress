@@ -2,7 +2,9 @@
 
 ## Descripción
 
-Proyecto de automatización de pruebas para el flujo de Login utilizando Cypress, JavaScript, Cucumber y el patrón de diseño Page Object Model (POM).
+Proyecto de automatización de pruebas del flujo de autenticación (Login) para la aplicación Automation Exercise, desarrollado con Cypress, JavaScript, Cucumber y el patrón de diseño Page Object Model (POM).
+
+**Aplicación bajo prueba:** https://www.automationexercise.com/
 
 ## Tecnologías
 
@@ -13,7 +15,7 @@ Proyecto de automatización de pruebas para el flujo de Login utilizando Cypress
 
 ## Estructura del proyecto
 
-```
+```text
 cypress
 │
 ├── e2e
@@ -57,7 +59,7 @@ Instalar dependencias:
 npm install
 ```
 
-## Ejecutar las pruebas
+## Ejecución
 
 Abrir Cypress:
 
@@ -71,10 +73,14 @@ Ejecutar en modo headless:
 npm run cy:run
 ```
 
-## Patrón utilizado
+## Patrón de diseño
 
-Se utilizó **Page Object Model (POM)** para separar la lógica de las páginas de los casos de prueba y facilitar el mantenimiento del proyecto.
+Se utilizó **Page Object Model (POM)** para separar los localizadores y la lógica de las páginas de los casos de prueba, facilitando el mantenimiento y la reutilización del código.
+
+## Resultado
+
+Todos los escenarios automatizados fueron ejecutados satisfactoriamente utilizando Cypress y Cucumber.
 
 ## Autor
 
-David Francys Torres Susanibar
+**David Francys Torres Susanibar**
